@@ -20,6 +20,9 @@ export default function Contact() {
   if (links.linkedin) rows.push({ label: "LinkedIn", value: "ofek-zagury", href: links.linkedin, external: true });
   if (links.github) rows.push({ label: "GitHub", value: "OfekZagury", href: links.github, external: true });
   if (links.cv) rows.push({ label: "Resume", value: "Download PDF", href: links.cv, external: true });
+  if (links.gradesheet) rows.push({ label: "Grade sheet", value: "Download PDF", href: links.gradesheet, external: true });
+  if (links.cvAndGradesheet)
+    rows.push({ label: "Resume + grade sheet", value: "Download PDF", href: links.cvAndGradesheet, external: true });
 
   return (
     <section id="contact" aria-labelledby="contact-title" className="navy-surface relative overflow-hidden">
@@ -62,7 +65,7 @@ export default function Contact() {
                 className="group flex items-center justify-between gap-4 py-5 transition sm:py-6"
               >
                 <span className="font-display text-xs uppercase tracking-[0.28em] text-navy-200/80">{row.label}</span>
-                <span className="flex items-center gap-3 font-display text-lg font-medium text-ivory transition group-hover:text-gold-200 sm:text-2xl">
+                <span className="flex shrink-0 items-center gap-3 whitespace-nowrap font-display text-lg font-medium text-ivory transition group-hover:text-gold-200 sm:text-2xl">
                   {row.value}
                   <ArrowUpRight className="h-5 w-5 text-gold-300 transition group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
                 </span>

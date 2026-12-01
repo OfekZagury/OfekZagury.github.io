@@ -59,6 +59,12 @@ export default function Hero() {
               <FileDown className="h-4 w-4" />
             </a>
           )}
+          {links.gradesheet && (
+            <a href={links.gradesheet} target="_blank" rel="noreferrer" className={GHOST_BUTTON_ON_NAVY}>
+              Grade sheet
+              <FileDown className="h-4 w-4" />
+            </a>
+          )}
           <span className="mx-1 hidden h-6 w-px bg-white/15 sm:block" aria-hidden="true" />
           {links.linkedin && (
             <a href={links.linkedin} target="_blank" rel="noreferrer" className={ICON_BUTTON_ON_NAVY} aria-label="LinkedIn">

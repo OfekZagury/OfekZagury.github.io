@@ -8,7 +8,7 @@ export const profile = {
   headline: "Building *AI systems* that hold up in *production*.",
   // Summary from the resume, shown under the name
   intro:
-    "Software Engineer with 1.5+ years building production systems in Python and TypeScript, and a B.Sc. in Computer Science from Reichman University (GPA 92, Dean's List, years 1 and 2). A constant learner, I closely follow the AI revolution and the new tools it brings. Leading a combat team in the reserves taught me responsibility, clear communication and calm under pressure, and I bring those to every project and team.",
+    "Software Engineer with 1.5+ years building production systems in Python and TypeScript, and a B.Sc. in Computer Science from Reichman University (GPA 92.62, Dean's List, years 1 and 2). A constant learner, I closely follow the AI revolution and the new tools it brings. Leading a combat team in the reserves taught me responsibility, clear communication and calm under pressure, and I bring those to every project and team.",
   contactBlurb:
     "Open to roles and collaborations in AI and backend engineering. The fastest way to reach me is below.",
   links: {
@@ -16,5 +16,7 @@ export const profile = {
     linkedin: "https://www.linkedin.com/in/ofek-zagury/",
     email: "ofek9986@gmail.com",
     cv: "/Ofek-Zagury-Resume.pdf", // file lives in /public (public version, no phone number)
+    gradesheet: "/Ofek-Zagury-Gradesheet.pdf", // official transcript, lives in /public
+    cvAndGradesheet: "/Ofek-Zagury-Resume-and-Gradesheet.pdf", // resume + transcript in one PDF
   },
 };

@@ -44,8 +44,8 @@ export const timeline: TimelineGroup[] = [
         role: "B.Sc. in Computer Science",
         period: "2023 – July 2026",
         bullets: [
-          "GPA 92 · Excellence Scholarship recipient",
-          "Dean's Excellence List in years 1 and 2 (GPA 92.15, 94.65)",
+          "GPA 92.62 · Excellence Scholarship recipient",
+          "Dean's Excellence List in years 1 and 2 (GPA 92.15, 94.66)",
         ],
       },
     ],
