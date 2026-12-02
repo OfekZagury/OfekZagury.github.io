@@ -8,7 +8,7 @@ export const profile = {
   headline: "Building *AI systems* that hold up in *production*.",
   // Summary from the resume, shown under the name
   intro:
-    "Software Engineer with 1.5+ years building production systems in Python and TypeScript, and a B.Sc. in Computer Science from Reichman University (GPA 92.62, Dean's List, years 1 and 2). A constant learner, I closely follow the AI revolution and the new tools it brings. Leading a combat team in the reserves taught me responsibility, clear communication and calm under pressure, and I bring those to every project and team.",
+    "Software Engineer with 1.5+ years building production systems in Python, TypeScript and more, including multi-agent AI systems and Docker-based microservices, and a B.Sc. in Computer Science from Reichman University (GPA 92.62, Dean's List, years 1 and 2). As co-founder and tech lead of Dor ha-Why, I turned an idea into a production AI product that won a paying partner in 18 weeks and has handled 8,900+ queries. A constant learner, I closely follow the AI revolution and the new tools it brings. Leading a combat team in the reserves taught me responsibility, clear communication and calm under pressure, and I bring those to every project and team.",
   contactBlurb:
     "Open to roles and collaborations in AI and backend engineering. The fastest way to reach me is below.",
   links: {

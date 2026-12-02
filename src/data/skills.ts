@@ -13,8 +13,9 @@ export const skillGroups: SkillGroup[] = [
       "Tool calling",
       "Grounded retrieval with citations",
       "RAG & GraphRAG",
+      "Embeddings & semantic search",
       "LLM evaluation",
-      "Prompt caching & cost optimization",
+      "Prompt engineering & caching",
     ],
   },
   {
@@ -34,7 +35,9 @@ export const skillGroups: SkillGroup[] = [
       "PostgreSQL",
       "Redis",
       "RabbitMQ",
+      "ChromaDB",
       "Docker",
+      "Docker Compose",
     ],
   },
   {
@@ -50,7 +53,9 @@ export const skillGroups: SkillGroup[] = [
     skills: [
       "Git",
       "GitHub Actions CI/CD",
+      "Datadog",
       "Vercel",
+      "Kubernetes (coursework)",
       "Automated testing (pytest)",
       "Claude Code",
       "OpenAI Codex",

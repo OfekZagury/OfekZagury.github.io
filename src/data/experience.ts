@@ -26,10 +26,9 @@ export const timeline: TimelineGroup[] = [
         role: "Student Software Engineer",
         period: "April 2025 – Present",
         bullets: [
-          "Build and maintain the company's internal web interface, used daily by analysts and managers, integrating financial data with a clear, user-friendly design",
-          "Refactored the monolithic backend into Flask microservices (database access, internal-system data fetching, data processing and email sending), containerized with Docker",
-          "Build Python data pipelines that pull data from internal systems and MongoDB and serve it to the platform through REST APIs",
-          "Develop frontend features in JavaScript, HTML and CSS that present processed financial data in clear tables, plus custom Python tools for operational needs",
+          "Build Python data pipelines that pull data from internal systems and MongoDB and serve them through REST APIs",
+          "Refactored the monolithic backend into 10+ Flask microservices (database access, internal-system data fetching, data processing and email sending), containerized with Docker",
+          "Build and maintain the internal web platform (JavaScript, HTML/CSS) that analysts and managers use daily, plus custom Python tools for operations",
         ],
         tech: ["Python", "Flask", "Microservices", "Docker", "MongoDB", "REST APIs", "JavaScript", "HTML / CSS"],
       },
@@ -46,6 +45,8 @@ export const timeline: TimelineGroup[] = [
         bullets: [
           "GPA 92.62 · Excellence Scholarship recipient",
           "Dean's Excellence List in years 1 and 2 (GPA 92.15, 94.66)",
+          "Software Engineering with AI (95): AI agents and benchmarking, collaborative agents, agent memory, RAG, prompt engineering, verification of generated code",
+          "Cloud Computing and Software Engineering: Docker images, volumes and networking, Kubernetes, microservices, REST API specification, NGINX load balancing, high-availability and resiliency patterns, CI/CD",
         ],
       },
     ],
